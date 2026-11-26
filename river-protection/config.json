@@ -1,5 +1,5 @@
 {
-  "ecologyLayerUrl": "https://dev.uzspace.uz/server/rest/services/Hosted/Ecology_daryo_muhofazasi/FeatureServer/0",
+  "ecologyLayerUrl": "https://sgm.uzspace.uz/server/rest/services/Ecology/daryo_muhofazasi/FeatureServer/0",
   "accessConfig": {
     "fullAccessGroups": [],
     "fullAccessUsers": [],
