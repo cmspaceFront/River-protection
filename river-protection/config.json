@@ -1,0 +1,9 @@
+{
+  "ecologyLayerUrl": "https://dev.uzspace.uz/server/rest/services/Hosted/Ecology_daryo_muhofazasi/FeatureServer/0",
+  "accessConfig": {
+    "fullAccessGroups": [],
+    "fullAccessUsers": [],
+    "attachmentsDeniedUsers": [],
+    "rules": []
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "name": "river-protection",
+  "label": "River Protection Dashboard",
+  "type": "widget",
+  "description": "Full-page river protection (daryo muhofazasi) monitoring dashboard with ArcGIS map, region/district filters, charts and statistics.",
+  "version": "1.0.0",
+  "exbVersion": "1.14.0",
+  "author": "SpaceEco",
+  "icon": "icon.svg",
+  "properties": {
+    "hasSettingPage": true,
+    "hasStyle": false
+  },
+  "dataSource": true,
+  "supportDataAction": false,
+  "supportDataSource": true,
+  "widgetProps": [
+    "useDataSources"
+  ]
+}
